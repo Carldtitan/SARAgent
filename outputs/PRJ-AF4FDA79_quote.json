@@ -1,0 +1,255 @@
+{
+  "project_id": "PRJ-AF4FDA79",
+  "lines": [
+    {
+      "description": "[FCC] GSM/CDMA/W-CDMA/LTE/5G NR — Licensed Transmitter Compliance",
+      "hours": 0.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 0.0
+    },
+    {
+      "description": "[FCC] Wi-Fi 2.4 GHz — Conducted Output Power",
+      "hours": 8.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 2400.0
+    },
+    {
+      "description": "[FCC] Wi-Fi 2.4 GHz — Conducted Band Edge Emissions",
+      "hours": 4.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 1200.0
+    },
+    {
+      "description": "[FCC] Wi-Fi 2.4 GHz — Radiated Spurious Emissions (30 MHz – 25 GHz)",
+      "hours": 12.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 3600.0
+    },
+    {
+      "description": "[FCC] Wi-Fi 2.4 GHz — Radiated Peak/Band-Edge/Restricted-Band Emissions",
+      "hours": 8.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 2400.0
+    },
+    {
+      "description": "[FCC] Wi-Fi 5 GHz — Conducted Output Power",
+      "hours": 8.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 2400.0
+    },
+    {
+      "description": "[FCC] Wi-Fi 5 GHz — Conducted Band Edge Emissions",
+      "hours": 4.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 1200.0
+    },
+    {
+      "description": "[FCC] Wi-Fi 5 GHz — Radiated Spurious Emissions (30 MHz – 25 GHz)",
+      "hours": 12.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 3600.0
+    },
+    {
+      "description": "[FCC] Wi-Fi 5 GHz — Radiated Peak/Band-Edge/Restricted-Band Emissions",
+      "hours": 8.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 2400.0
+    },
+    {
+      "description": "[FCC] Wi-Fi 5 GHz — DFS Detection and Channel Availability Check",
+      "hours": 16.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 4800.0
+    },
+    {
+      "description": "[FCC] Wi-Fi 5 GHz — Transmit Power Control (TPC) Verification",
+      "hours": 4.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 1200.0
+    },
+    {
+      "description": "[FCC] Bluetooth — Conducted Output Power",
+      "hours": 8.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 2400.0
+    },
+    {
+      "description": "[FCC] Bluetooth — Conducted Band Edge Emissions",
+      "hours": 4.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 1200.0
+    },
+    {
+      "description": "[FCC] Bluetooth — Radiated Spurious Emissions (30 MHz – 25 GHz)",
+      "hours": 12.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 3600.0
+    },
+    {
+      "description": "[FCC] Bluetooth — Radiated Peak/Band-Edge/Restricted-Band Emissions",
+      "hours": 8.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 2400.0
+    },
+    {
+      "description": "[FCC] NFC — General Radiated Emissions",
+      "hours": 8.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 2400.0
+    },
+    {
+      "description": "[FCC] UWB — UWB Radiated Emissions (Indoor/Outdoor Operation)",
+      "hours": 20.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 6000.0
+    },
+    {
+      "description": "[FCC] UWB — Radiated Spurious Emissions",
+      "hours": 16.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 4800.0
+    },
+    {
+      "description": "[FCC] All Part 15 Radios (Wi-Fi 2.4 GHz, Wi-Fi 5 GHz, Bluetooth, NFC, UWB) — Part 15 Engineering Overhead & Report Drafting",
+      "hours": 75.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 22500.0
+    },
+    {
+      "description": "[FCC] All Transmitting Radios — SAR Engineering Overhead & Report Drafting",
+      "hours": 45.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 13500.0
+    },
+    {
+      "description": "[FCC] All Transmitting Radios — SAR Measurements (Head, Body-worn, Hotspot, Limb)",
+      "hours": 150.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 37500.0
+    },
+    {
+      "description": "[ISED] Wi-Fi 2.4 GHz — Conducted Output Power and EIRP",
+      "hours": 3.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 900.0
+    },
+    {
+      "description": "[ISED] Wi-Fi 2.4 GHz — Conducted Band-Edge Emissions",
+      "hours": 2.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 600.0
+    },
+    {
+      "description": "[ISED] Wi-Fi 2.4 GHz — Radiated Spurious Emissions",
+      "hours": 4.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 1200.0
+    },
+    {
+      "description": "[ISED] Wi-Fi 2.4 GHz — Restricted-Band Emissions",
+      "hours": 2.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 600.0
+    },
+    {
+      "description": "[ISED] Wi-Fi 2.4 GHz — Antenna Requirements",
+      "hours": 1.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 300.0
+    },
+    {
+      "description": "[ISED] Wi-Fi 2.4 GHz — Frequency Stability",
+      "hours": 2.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 600.0
+    },
+    {
+      "description": "[ISED] Wi-Fi 5 GHz — Conducted Output Power and EIRP",
+      "hours": 3.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 900.0
+    },
+    {
+      "description": "[ISED] Wi-Fi 5 GHz — Conducted Band-Edge Emissions",
+      "hours": 2.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 600.0
+    },
+    {
+      "description": "[ISED] Wi-Fi 5 GHz — Radiated Spurious Emissions",
+      "hours": 4.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 1200.0
+    },
+    {
+      "description": "[ISED] Wi-Fi 5 GHz — Restricted-Band Emissions",
+      "hours": 2.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 600.0
+    },
+    {
+      "description": "[ISED] Wi-Fi 5 GHz — Antenna Requirements",
+      "hours": 1.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 300.0
+    },
+    {
+      "description": "[ISED] Wi-Fi 5 GHz — Frequency Stability",
+      "hours": 2.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 600.0
+    },
+    {
+      "description": "[ISED] Wi-Fi 5 GHz — Dynamic Frequency Selection (DFS)",
+      "hours": 15.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 4500.0
+    },
+    {
+      "description": "[ISED] Bluetooth — Conducted Output Power and EIRP",
+      "hours": 3.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 900.0
+    },
+    {
+      "description": "[ISED] Bluetooth — Conducted Band-Edge Emissions",
+      "hours": 2.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 600.0
+    },
+    {
+      "description": "[ISED] Bluetooth — Radiated Spurious Emissions",
+      "hours": 4.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 1200.0
+    },
+    {
+      "description": "[ISED] Bluetooth — Restricted-Band Emissions",
+      "hours": 2.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 600.0
+    },
+    {
+      "description": "[ISED] Bluetooth — Antenna Requirements",
+      "hours": 1.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 300.0
+    },
+    {
+      "description": "[ISED] Bluetooth — Frequency Stability",
+      "hours": 2.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 600.0
+    },
+    {
+      "description": "[ISED] All Transmitting Radios — Specific Absorption Rate (SAR) Evaluation",
+      "hours": 25.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 7500.0
+    }
+  ],
+  "subtotal_usd": 146100.0,
+  "admin_fee_usd": 1500.0,
+  "total_usd": 147600.0,
+  "estimated_calendar_weeks": 9
+}

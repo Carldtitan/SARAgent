@@ -1,0 +1,256 @@
+{
+  "project_id": "PRJ-257DC56E",
+  "device_name": "MeshNode Industrial Gateway",
+  "requirements": [
+    {
+      "jurisdiction": "FCC",
+      "radio": "LoRa (Sub-GHz)",
+      "test_name": "Conducted Output Power",
+      "standard": "47 CFR §15.247(b)",
+      "procedure": null,
+      "estimated_lab_hours": 2.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Verify compliance with the maximum conducted output power limits for spread spectrum systems."
+    },
+    {
+      "jurisdiction": "FCC",
+      "radio": "LoRa (Sub-GHz)",
+      "test_name": "6dB Bandwidth",
+      "standard": "47 CFR §15.247(a)(2)",
+      "procedure": null,
+      "estimated_lab_hours": 2.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Demonstrate the minimum 6 dB bandwidth requirement for direct sequence spread spectrum operations."
+    },
+    {
+      "jurisdiction": "FCC",
+      "radio": "LoRa (Sub-GHz)",
+      "test_name": "Power Spectral Density",
+      "standard": "47 CFR §15.247(e)",
+      "procedure": null,
+      "estimated_lab_hours": 2.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Ensure the power spectral density does not exceed the specified limit of 8 dBm in any 3 kHz band."
+    },
+    {
+      "jurisdiction": "FCC",
+      "radio": "LoRa (Sub-GHz)",
+      "test_name": "Conducted Band-edge Emissions",
+      "standard": "47 CFR §15.247(d)",
+      "procedure": null,
+      "estimated_lab_hours": 2.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Verify that unwanted emissions at the band edges are at least 20 dB below the peak power of the in-band emission."
+    },
+    {
+      "jurisdiction": "FCC",
+      "radio": "LoRa (Sub-GHz)",
+      "test_name": "Radiated Spurious Emissions",
+      "standard": "47 CFR §15.247(d) and §15.209, restricted bands §15.205",
+      "procedure": null,
+      "estimated_lab_hours": 10.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Ensure that unwanted emissions outside the fundamental frequency band comply with the general radiated emission limits or the 20 dBc attenuation requirement, and restricted band limits."
+    },
+    {
+      "jurisdiction": "FCC",
+      "radio": "LoRa (Sub-GHz)",
+      "test_name": "Antenna Requirements Check",
+      "standard": "47 CFR §15.203 and §15.247(b)",
+      "procedure": null,
+      "estimated_lab_hours": 1.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Verify that the antenna is permanently attached, uses a unique coupling, or meets the gain limitations."
+    },
+    {
+      "jurisdiction": "FCC",
+      "radio": "BLE 5.0",
+      "test_name": "Conducted Output Power",
+      "standard": "47 CFR §15.247(b)",
+      "procedure": null,
+      "estimated_lab_hours": 2.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Verify compliance with the maximum conducted output power limits for spread spectrum systems."
+    },
+    {
+      "jurisdiction": "FCC",
+      "radio": "BLE 5.0",
+      "test_name": "6dB Bandwidth",
+      "standard": "47 CFR §15.247(a)(2)",
+      "procedure": null,
+      "estimated_lab_hours": 2.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Demonstrate the minimum 6 dB bandwidth requirement for direct sequence spread spectrum operations."
+    },
+    {
+      "jurisdiction": "FCC",
+      "radio": "BLE 5.0",
+      "test_name": "Power Spectral Density",
+      "standard": "47 CFR §15.247(e)",
+      "procedure": null,
+      "estimated_lab_hours": 2.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Ensure the power spectral density does not exceed the specified limit of 8 dBm in any 3 kHz band."
+    },
+    {
+      "jurisdiction": "FCC",
+      "radio": "BLE 5.0",
+      "test_name": "Conducted Band-edge Emissions",
+      "standard": "47 CFR §15.247(d)",
+      "procedure": null,
+      "estimated_lab_hours": 2.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Verify that unwanted emissions at the band edges are at least 20 dB below the peak power of the in-band emission."
+    },
+    {
+      "jurisdiction": "FCC",
+      "radio": "BLE 5.0",
+      "test_name": "Radiated Spurious Emissions",
+      "standard": "47 CFR §15.247(d) and §15.209, restricted bands §15.205",
+      "procedure": null,
+      "estimated_lab_hours": 10.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Ensure that unwanted emissions outside the fundamental frequency band comply with the general radiated emission limits or the 20 dBc attenuation requirement, and restricted band limits."
+    },
+    {
+      "jurisdiction": "FCC",
+      "radio": "BLE 5.0",
+      "test_name": "Antenna Requirements Check",
+      "standard": "47 CFR §15.203 and §15.247(b)",
+      "procedure": null,
+      "estimated_lab_hours": 1.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Verify that the antenna is permanently attached, uses a unique coupling, or meets the gain limitations."
+    },
+    {
+      "jurisdiction": "FCC",
+      "radio": "All Radios",
+      "test_name": "RF Exposure Evaluation (MPE)",
+      "standard": "47 CFR §2.1091",
+      "procedure": null,
+      "estimated_lab_hours": 2.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "To ensure the device complies with the maximum permissible exposure limits for general population/uncontrolled exposure, as it operates at a fixed location greater than 20 cm from persons."
+    },
+    {
+      "jurisdiction": "ISED",
+      "radio": "LoRa (Sub-GHz)",
+      "test_name": "Conducted Output Power and EIRP",
+      "standard": "RSS-247",
+      "procedure": "",
+      "estimated_lab_hours": 2.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Required for all transmitters under RSS-247."
+    },
+    {
+      "jurisdiction": "ISED",
+      "radio": "LoRa (Sub-GHz)",
+      "test_name": "Conducted Band-Edge Emissions",
+      "standard": "RSS-247",
+      "procedure": "",
+      "estimated_lab_hours": 2.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Required for all transmitters under RSS-247."
+    },
+    {
+      "jurisdiction": "ISED",
+      "radio": "LoRa (Sub-GHz)",
+      "test_name": "Radiated Spurious Emissions",
+      "standard": "RSS-247",
+      "procedure": "",
+      "estimated_lab_hours": 4.0,
+      "estimated_robot_hours": 2.0,
+      "rationale": "Required for all transmitters under RSS-247."
+    },
+    {
+      "jurisdiction": "ISED",
+      "radio": "LoRa (Sub-GHz)",
+      "test_name": "Restricted Band Emissions",
+      "standard": "RSS-Gen \\u00a78.10",
+      "procedure": "",
+      "estimated_lab_hours": 1.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Required per RSS-Gen for all transmitters."
+    },
+    {
+      "jurisdiction": "ISED",
+      "radio": "LoRa (Sub-GHz)",
+      "test_name": "Antenna Requirements",
+      "standard": "RSS-Gen \\u00a76.8",
+      "procedure": "",
+      "estimated_lab_hours": 0.5,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Required per RSS-Gen for all transmitters."
+    },
+    {
+      "jurisdiction": "ISED",
+      "radio": "LoRa (Sub-GHz)",
+      "test_name": "Frequency Stability",
+      "standard": "RSS-Gen",
+      "procedure": "",
+      "estimated_lab_hours": 2.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Required for all transmitters under RSS-Gen if operating near band edge."
+    },
+    {
+      "jurisdiction": "ISED",
+      "radio": "BLE 5.0",
+      "test_name": "Conducted Output Power and EIRP",
+      "standard": "RSS-247",
+      "procedure": "",
+      "estimated_lab_hours": 2.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Required for all transmitters under RSS-247."
+    },
+    {
+      "jurisdiction": "ISED",
+      "radio": "BLE 5.0",
+      "test_name": "Conducted Band-Edge Emissions",
+      "standard": "RSS-247",
+      "procedure": "",
+      "estimated_lab_hours": 2.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Required for all transmitters under RSS-247."
+    },
+    {
+      "jurisdiction": "ISED",
+      "radio": "BLE 5.0",
+      "test_name": "Radiated Spurious Emissions",
+      "standard": "RSS-247",
+      "procedure": "",
+      "estimated_lab_hours": 4.0,
+      "estimated_robot_hours": 2.0,
+      "rationale": "Required for all transmitters under RSS-247."
+    },
+    {
+      "jurisdiction": "ISED",
+      "radio": "BLE 5.0",
+      "test_name": "Restricted Band Emissions",
+      "standard": "RSS-Gen \",\"8.10",
+      "procedure": "",
+      "estimated_lab_hours": 1.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Required per RSS-Gen for all transmitters."
+    },
+    {
+      "jurisdiction": "ISED",
+      "radio": "BLE 5.0",
+      "test_name": "Antenna Requirements",
+      "standard": "RSS-Gen \",\"6.8",
+      "procedure": "",
+      "estimated_lab_hours": 0.5,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Required per RSS-Gen for all transmitters."
+    },
+    {
+      "jurisdiction": "ISED",
+      "radio": "BLE 5.0",
+      "test_name": "Frequency Stability",
+      "standard": "RSS-Gen",
+      "procedure": "",
+      "estimated_lab_hours": 2.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Required for all transmitters under RSS-Gen if operating near band edge."
+    }
+  ]
+}

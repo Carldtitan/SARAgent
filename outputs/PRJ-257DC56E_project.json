@@ -1,0 +1,14 @@
+{
+  "project_id": "PRJ-257DC56E",
+  "device_name": "MeshNode Industrial Gateway",
+  "device_codename": "MN-IG-2",
+  "applicant": "MeshNode Industrial",
+  "contact_name": "Arjun Malhotra",
+  "contact_email": "REDACTED",
+  "target_jurisdictions": [
+    "FCC",
+    "ISED"
+  ],
+  "spec_filename": "bom_meshnode_gateway.md",
+  "raw_email": "From: REDACTED\nTo: REDACTED\nSubject: Cert kickoff — MeshNode Industrial Gateway (MN-IG-2)\n\nHi,\n\nWe have a new sub-GHz LoRa industrial gateway ready for FCC and ISED scoping.\nSpec attached. Fixed wall-mounted install in warehouses, no body proximity.\n\nTarget markets: USA + Canada.\n\nQuote when you can — no rush, but we'd like to start the test campaign in\nAugust.\n\nThanks,\nArjun Malhotra\nCompliance Engineering, MeshNode Industrial\n"
+}

@@ -1,0 +1,14 @@
+{
+  "project_id": "PRJ-E22C2A67",
+  "device_name": "EchoNote Mini smart speaker",
+  "device_codename": "EN-MS-1",
+  "applicant": "EchoNote Audio",
+  "contact_name": "Tom Lee",
+  "contact_email": "REDACTED",
+  "target_jurisdictions": [
+    "FCC",
+    "ISED"
+  ],
+  "spec_filename": "bom_echonote_speaker.md",
+  "raw_email": "From: REDACTED\nTo: REDACTED\nSubject: Cert kickoff — EchoNote Mini smart speaker (EN-MS-1)\n\nHello,\n\nEchoNote Mini is our new tabletop smart speaker. Wi-Fi 6 (2.4 + 5 GHz) plus\nBluetooth for setup. Spec attached.\n\nTarget ship-to: USA and Canada.\n\nThis device is wall-powered and sits on a counter — not portable, not body-worn.\nWe expect MPE rather than SAR.\n\nPlease scope and send a quote.\n\nTom Lee\nCompliance, EchoNote Audio\n"
+}

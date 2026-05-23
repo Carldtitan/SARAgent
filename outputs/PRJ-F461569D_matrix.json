@@ -1,0 +1,136 @@
+{
+  "project_id": "PRJ-F461569D",
+  "device_name": "FitTrack Mini",
+  "requirements": [
+    {
+      "jurisdiction": "FCC",
+      "radio": "Bluetooth Low Energy 5.3",
+      "test_name": "Conducted Output Power",
+      "standard": "§15.247(b)",
+      "procedure": null,
+      "estimated_lab_hours": 5.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Required for all Part 15.247 transmitters to verify maximum output power compliance."
+    },
+    {
+      "jurisdiction": "FCC",
+      "radio": "Bluetooth Low Energy 5.3",
+      "test_name": "Conducted Band-Edge Emissions",
+      "standard": "§15.247(d)",
+      "procedure": null,
+      "estimated_lab_hours": 5.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Required to ensure that emissions at the band edges of the operating frequency are compliant with limits."
+    },
+    {
+      "jurisdiction": "FCC",
+      "radio": "Bluetooth Low Energy 5.3",
+      "test_name": "Radiated Spurious Emissions",
+      "standard": "§15.247(d), §15.205, §15.209",
+      "procedure": null,
+      "estimated_lab_hours": 10.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "General requirement for all Part 15 transmitters to ensure emissions outside the fundamental frequency comply with general radiated limits and restricted band limits."
+    },
+    {
+      "jurisdiction": "FCC",
+      "radio": "Bluetooth Low Energy 5.3",
+      "test_name": "Radiated Band-Edge Emissions (Restricted Bands)",
+      "standard": "§15.247(d), §15.205, §15.209",
+      "procedure": null,
+      "estimated_lab_hours": 8.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "To confirm compliance at the specific band edges, particularly where they fall into restricted frequency bands."
+    },
+    {
+      "jurisdiction": "FCC",
+      "radio": "Bluetooth Low Energy 5.3",
+      "test_name": "Antenna Requirements",
+      "standard": "§15.203, §15.247(b)",
+      "procedure": null,
+      "estimated_lab_hours": 2.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Required to ensure the antenna meets FCC requirements regarding permanent attachment and gain limits."
+    },
+    {
+      "jurisdiction": "FCC",
+      "radio": "Bluetooth Low Energy 5.3",
+      "test_name": "RF Exposure / SAR Evaluation",
+      "standard": "47 CFR §2.1093",
+      "procedure": "KDB 447498 D01",
+      "estimated_lab_hours": 40.0,
+      "estimated_robot_hours": 10.0,
+      "rationale": "Required for portable and body-worn devices operating within 20 cm of the human body, as per 47 CFR §2.1093 and KDB 447498 D01."
+    },
+    {
+      "jurisdiction": "ISED",
+      "radio": "Bluetooth Low Energy 5.3",
+      "test_name": "Conducted Output Power",
+      "standard": "RSS-247 §5.4(d)",
+      "procedure": "ANSI C63.10",
+      "estimated_lab_hours": 3.0,
+      "estimated_robot_hours": 2.0,
+      "rationale": "Required for Digital Transmission Systems (DTS) operating in the 2400-2483.5 MHz band."
+    },
+    {
+      "jurisdiction": "ISED",
+      "radio": "Bluetooth Low Energy 5.3",
+      "test_name": "Conducted Band Edge Emissions",
+      "standard": "RSS-247 §5.5",
+      "procedure": "ANSI C63.10",
+      "estimated_lab_hours": 3.0,
+      "estimated_robot_hours": 2.0,
+      "rationale": "Required to ensure emissions outside the operating band are below specified limits."
+    },
+    {
+      "jurisdiction": "ISED",
+      "radio": "Bluetooth Low Energy 5.3",
+      "test_name": "Radiated Spurious Emissions",
+      "standard": "RSS-247 §5.5",
+      "procedure": "ANSI C63.10",
+      "estimated_lab_hours": 10.0,
+      "estimated_robot_hours": 6.0,
+      "rationale": "Required for emissions outside the operating band and for general radiated emissions from the device."
+    },
+    {
+      "jurisdiction": "ISED",
+      "radio": "Bluetooth Low Energy 5.3",
+      "test_name": "Restricted Band Emissions",
+      "standard": "RSS-Gen §8.10",
+      "procedure": "ANSI C63.10",
+      "estimated_lab_hours": 0.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Covered under the 'Radiated Spurious Emissions' test, which encompasses measurements within restricted frequency bands as specified by RSS-Gen."
+    },
+    {
+      "jurisdiction": "ISED",
+      "radio": "Bluetooth Low Energy 5.3",
+      "test_name": "Antenna Requirements",
+      "standard": "RSS-Gen §6.8",
+      "procedure": "N/A",
+      "estimated_lab_hours": 1.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Review of antenna characteristics and gain is required to ensure compliance with ISED antenna standards."
+    },
+    {
+      "jurisdiction": "ISED",
+      "radio": "Bluetooth Low Energy 5.3",
+      "test_name": "Frequency Stability",
+      "standard": "RSS-Gen §6.11",
+      "procedure": "ANSI C63.10",
+      "estimated_lab_hours": 4.0,
+      "estimated_robot_hours": 2.0,
+      "rationale": "Required for digital transmission systems to ensure stable operation within the specified frequency band over varying temperature and voltage conditions."
+    },
+    {
+      "jurisdiction": "ISED",
+      "radio": "Bluetooth Low Energy 5.3",
+      "test_name": "RF Exposure (SAR) Evaluation",
+      "standard": "RSS-102 Issue 5",
+      "procedure": "IEC 62209-2, IEEE/IEC 62209-1528",
+      "estimated_lab_hours": 6.0,
+      "estimated_robot_hours": 4.0,
+      "rationale": "The device is portable and body-worn, requiring Specific Absorption Rate (SAR) evaluation to demonstrate compliance with RF exposure limits."
+    }
+  ]
+}

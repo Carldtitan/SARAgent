@@ -1,0 +1,21 @@
+From: REDACTED
+To: REDACTED
+Subject: Cert kickoff — FitTrack Mini fitness band (FT-M1)
+
+Hi LabPilot,
+
+We're getting ready to launch our new wrist-worn fitness tracker, FitTrack Mini
+(model FT-M1). The product spec is attached.
+
+Target ship-to:
+- United States (FCC)
+- Canada (ISED)
+
+We've finished design freeze and we have working DVT units. We'd like to start
+the cert campaign by mid-June.
+
+Please scope and quote.
+
+Thanks,
+Priya Shah
+Hardware Compliance, FitTrack Wearables

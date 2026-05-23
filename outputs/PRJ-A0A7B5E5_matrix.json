@@ -1,0 +1,136 @@
+{
+  "project_id": "PRJ-A0A7B5E5",
+  "device_name": "FitTrack Mini fitness band",
+  "requirements": [
+    {
+      "jurisdiction": "FCC",
+      "radio": "Bluetooth Low Energy 5.3",
+      "test_name": "Conducted Output Power",
+      "standard": "§15.247(b)(3)",
+      "procedure": null,
+      "estimated_lab_hours": 5.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Required to ensure the peak conducted output power of the DTS device operating in the 2400-2483.5 MHz band is within specified limits."
+    },
+    {
+      "jurisdiction": "FCC",
+      "radio": "Bluetooth Low Energy 5.3",
+      "test_name": "Conducted Band-Edge Emissions",
+      "standard": "§15.247(d)",
+      "procedure": null,
+      "estimated_lab_hours": 5.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Required to ensure that any 100 kHz bandwidth outside the frequency band in which the spread spectrum or digitally modulated intentional radiator is operating does not exceed 20 dB below the highest in-band peak PSD."
+    },
+    {
+      "jurisdiction": "FCC",
+      "radio": "Bluetooth Low Energy 5.3",
+      "test_name": "Radiated Spurious Emissions",
+      "standard": "§15.247(d), §15.209",
+      "procedure": "ANSI C63.10",
+      "estimated_lab_hours": 10.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Required to measure unwanted emissions outside the operating frequency band up to the 10th harmonic, ensuring compliance with general radiated emission limits and §15.247(d) requirements."
+    },
+    {
+      "jurisdiction": "FCC",
+      "radio": "Bluetooth Low Energy 5.3",
+      "test_name": "Radiated Restricted Band Emissions",
+      "standard": "§15.205, §15.209",
+      "procedure": "ANSI C63.10",
+      "estimated_lab_hours": 8.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Required to verify that any emissions falling into FCC restricted bands comply with the stricter general radiated emission limits specified in §15.209."
+    },
+    {
+      "jurisdiction": "FCC",
+      "radio": "Bluetooth Low Energy 5.3",
+      "test_name": "Antenna Requirements Check",
+      "standard": "§15.203, §15.247(b)",
+      "procedure": null,
+      "estimated_lab_hours": 2.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Verification that the device complies with antenna requirements, such as using a permanently attached antenna or a unique antenna connector, and ensuring antenna gain limits are not exceeded."
+    },
+    {
+      "jurisdiction": "FCC",
+      "radio": "Bluetooth Low Energy 5.3",
+      "test_name": "Specific Absorption Rate (SAR) Evaluation",
+      "standard": "47 CFR §2.1093",
+      "procedure": "KDB 447498 D01 General RF Exposure Guidance",
+      "estimated_lab_hours": 45.0,
+      "estimated_robot_hours": 10.0,
+      "rationale": "The device is portable and body-worn, requiring Specific Absorption Rate (SAR) evaluation to assess compliance with RF exposure limits for devices used within 20 cm of the human body."
+    },
+    {
+      "jurisdiction": "ISED",
+      "radio": "Bluetooth Low Energy 5.3",
+      "test_name": "Conducted Output Power and EIRP",
+      "standard": "RSS-247",
+      "procedure": null,
+      "estimated_lab_hours": 2.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Device operates in the 2400-2483.5 MHz ISM band under RSS-247, requiring conducted output power and EIRP measurements."
+    },
+    {
+      "jurisdiction": "ISED",
+      "radio": "Bluetooth Low Energy 5.3",
+      "test_name": "Conducted Band-edge Emissions",
+      "standard": "RSS-247",
+      "procedure": null,
+      "estimated_lab_hours": 2.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Device operates in the 2400-2483.5 MHz ISM band under RSS-247, requiring conducted band-edge emissions measurements."
+    },
+    {
+      "jurisdiction": "ISED",
+      "radio": "Bluetooth Low Energy 5.3",
+      "test_name": "Radiated Spurious Emissions",
+      "standard": "RSS-247",
+      "procedure": null,
+      "estimated_lab_hours": 6.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Device operates in the 2400-2483.5 MHz ISM band under RSS-247, requiring radiated spurious emissions measurements."
+    },
+    {
+      "jurisdiction": "ISED",
+      "radio": "Bluetooth Low Energy 5.3",
+      "test_name": "Restricted-band Emissions",
+      "standard": "RSS-Gen \"8.10",
+      "procedure": null,
+      "estimated_lab_hours": 3.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "General requirement for all license-exempt devices to comply with restricted-band emission limits."
+    },
+    {
+      "jurisdiction": "ISED",
+      "radio": "Bluetooth Low Energy 5.3",
+      "test_name": "Antenna Requirements",
+      "standard": "RSS-Gen \":6.8",
+      "procedure": null,
+      "estimated_lab_hours": 1.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "General requirement for all license-exempt devices regarding antenna characteristics."
+    },
+    {
+      "jurisdiction": "ISED",
+      "radio": "Bluetooth Low Energy 5.3",
+      "test_name": "Frequency Stability",
+      "standard": "RSS-Gen",
+      "procedure": null,
+      "estimated_lab_hours": 2.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "General requirement for license-exempt devices to ensure operation within the specified frequency band."
+    },
+    {
+      "jurisdiction": "ISED",
+      "radio": "Bluetooth Low Energy 5.3",
+      "test_name": "SAR Evaluation",
+      "standard": "RSS-102",
+      "procedure": "RSS-102",
+      "estimated_lab_hours": 5.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "The device is portable and body-worn, requiring RF exposure compliance evaluation per RSS-102."
+    }
+  ]
+}

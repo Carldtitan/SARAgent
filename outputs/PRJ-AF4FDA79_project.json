@@ -1,0 +1,14 @@
+{
+  "project_id": "PRJ-AF4FDA79",
+  "device_name": "Apple iPhone",
+  "device_codename": "A2481",
+  "applicant": "Example Vendor Co.",
+  "contact_name": "Jane Smith",
+  "contact_email": "REDACTED",
+  "target_jurisdictions": [
+    "FCC",
+    "ISED"
+  ],
+  "spec_filename": "sar_report.pdf",
+  "raw_email": "From: REDACTED\nTo: REDACTED\nSubject: Cert kickoff — new flagship smartphone\n\nTeam,\n\nWe have a new flagship smartphone ready for FCC and ISED certification. The\nhardware spec / FCC test report is attached for your reference.\n\nTarget ship-to:\n- United States (FCC)\n- Canada (ISED)\n\nPlease scope the certification work and send a quote this week. We'd like to\nstart the test campaign within the next two weeks.\n\nThanks,\nJane Smith\nDirector, Compliance\nExample Vendor Co.\n"
+}

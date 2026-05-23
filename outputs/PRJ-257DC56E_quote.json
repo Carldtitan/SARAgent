@@ -1,0 +1,159 @@
+{
+  "project_id": "PRJ-257DC56E",
+  "lines": [
+    {
+      "description": "[FCC] LoRa (Sub-GHz) — Conducted Output Power",
+      "hours": 2.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 600.0
+    },
+    {
+      "description": "[FCC] LoRa (Sub-GHz) — 6dB Bandwidth",
+      "hours": 2.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 600.0
+    },
+    {
+      "description": "[FCC] LoRa (Sub-GHz) — Power Spectral Density",
+      "hours": 2.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 600.0
+    },
+    {
+      "description": "[FCC] LoRa (Sub-GHz) — Conducted Band-edge Emissions",
+      "hours": 2.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 600.0
+    },
+    {
+      "description": "[FCC] LoRa (Sub-GHz) — Radiated Spurious Emissions",
+      "hours": 10.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 3000.0
+    },
+    {
+      "description": "[FCC] LoRa (Sub-GHz) — Antenna Requirements Check",
+      "hours": 1.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 300.0
+    },
+    {
+      "description": "[FCC] BLE 5.0 — Conducted Output Power",
+      "hours": 2.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 600.0
+    },
+    {
+      "description": "[FCC] BLE 5.0 — 6dB Bandwidth",
+      "hours": 2.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 600.0
+    },
+    {
+      "description": "[FCC] BLE 5.0 — Power Spectral Density",
+      "hours": 2.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 600.0
+    },
+    {
+      "description": "[FCC] BLE 5.0 — Conducted Band-edge Emissions",
+      "hours": 2.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 600.0
+    },
+    {
+      "description": "[FCC] BLE 5.0 — Radiated Spurious Emissions",
+      "hours": 10.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 3000.0
+    },
+    {
+      "description": "[FCC] BLE 5.0 — Antenna Requirements Check",
+      "hours": 1.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 300.0
+    },
+    {
+      "description": "[FCC] All Radios — RF Exposure Evaluation (MPE)",
+      "hours": 2.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 600.0
+    },
+    {
+      "description": "[ISED] LoRa (Sub-GHz) — Conducted Output Power and EIRP",
+      "hours": 2.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 600.0
+    },
+    {
+      "description": "[ISED] LoRa (Sub-GHz) — Conducted Band-Edge Emissions",
+      "hours": 2.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 600.0
+    },
+    {
+      "description": "[ISED] LoRa (Sub-GHz) — Radiated Spurious Emissions",
+      "hours": 6.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 1700.0
+    },
+    {
+      "description": "[ISED] LoRa (Sub-GHz) — Restricted Band Emissions",
+      "hours": 1.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 300.0
+    },
+    {
+      "description": "[ISED] LoRa (Sub-GHz) — Antenna Requirements",
+      "hours": 0.5,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 150.0
+    },
+    {
+      "description": "[ISED] LoRa (Sub-GHz) — Frequency Stability",
+      "hours": 2.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 600.0
+    },
+    {
+      "description": "[ISED] BLE 5.0 — Conducted Output Power and EIRP",
+      "hours": 2.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 600.0
+    },
+    {
+      "description": "[ISED] BLE 5.0 — Conducted Band-Edge Emissions",
+      "hours": 2.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 600.0
+    },
+    {
+      "description": "[ISED] BLE 5.0 — Radiated Spurious Emissions",
+      "hours": 6.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 1700.0
+    },
+    {
+      "description": "[ISED] BLE 5.0 — Restricted Band Emissions",
+      "hours": 1.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 300.0
+    },
+    {
+      "description": "[ISED] BLE 5.0 — Antenna Requirements",
+      "hours": 0.5,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 150.0
+    },
+    {
+      "description": "[ISED] BLE 5.0 — Frequency Stability",
+      "hours": 2.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 600.0
+    }
+  ],
+  "subtotal_usd": 19900.0,
+  "admin_fee_usd": 1500.0,
+  "total_usd": 21400.0,
+  "estimated_calendar_weeks": 6
+}

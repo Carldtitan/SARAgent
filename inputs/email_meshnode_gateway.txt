@@ -1,0 +1,17 @@
+From: REDACTED
+To: REDACTED
+Subject: Cert kickoff — MeshNode Industrial Gateway (MN-IG-2)
+
+Hi,
+
+We have a new sub-GHz LoRa industrial gateway ready for FCC and ISED scoping.
+Spec attached. Fixed wall-mounted install in warehouses, no body proximity.
+
+Target markets: USA + Canada.
+
+Quote when you can — no rush, but we'd like to start the test campaign in
+August.
+
+Thanks,
+Arjun Malhotra
+Compliance Engineering, MeshNode Industrial

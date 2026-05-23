@@ -1,0 +1,416 @@
+{
+  "project_id": "PRJ-AF4FDA79",
+  "device_name": "Apple iPhone",
+  "requirements": [
+    {
+      "jurisdiction": "FCC",
+      "radio": "GSM/CDMA/W-CDMA/LTE/5G NR",
+      "test_name": "Licensed Transmitter Compliance",
+      "standard": "Part 22/24/27/90",
+      "procedure": null,
+      "estimated_lab_hours": 0.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "These radios are licensed transmitters (Part 22/24/27/90) and fall outside the scope of the provided Part 15 skill summary. A specialist in licensed cellular compliance is required for these evaluations."
+    },
+    {
+      "jurisdiction": "FCC",
+      "radio": "Wi-Fi 2.4 GHz",
+      "test_name": "Conducted Output Power",
+      "standard": "§15.247",
+      "procedure": null,
+      "estimated_lab_hours": 8.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "To measure the maximum conducted output power of the intentional radiator."
+    },
+    {
+      "jurisdiction": "FCC",
+      "radio": "Wi-Fi 2.4 GHz",
+      "test_name": "Conducted Band Edge Emissions",
+      "standard": "§15.247(d)",
+      "procedure": null,
+      "estimated_lab_hours": 4.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "To ensure emissions outside the operating band meet specified limits at the band edges."
+    },
+    {
+      "jurisdiction": "FCC",
+      "radio": "Wi-Fi 2.4 GHz",
+      "test_name": "Radiated Spurious Emissions (30 MHz – 25 GHz)",
+      "standard": "§15.247(d), §15.209, §15.205",
+      "procedure": null,
+      "estimated_lab_hours": 12.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "To measure unwanted emissions in restricted bands and verify compliance with general radiated field strength limits."
+    },
+    {
+      "jurisdiction": "FCC",
+      "radio": "Wi-Fi 2.4 GHz",
+      "test_name": "Radiated Peak/Band-Edge/Restricted-Band Emissions",
+      "standard": "§15.247(d), §15.209, §15.205",
+      "procedure": null,
+      "estimated_lab_hours": 8.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "To verify compliance with restricted band and general radiated limits for specific band edge and peak emissions."
+    },
+    {
+      "jurisdiction": "FCC",
+      "radio": "Wi-Fi 5 GHz",
+      "test_name": "Conducted Output Power",
+      "standard": "§15.407",
+      "procedure": null,
+      "estimated_lab_hours": 8.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "To measure the maximum conducted output power of the intentional radiator."
+    },
+    {
+      "jurisdiction": "FCC",
+      "radio": "Wi-Fi 5 GHz",
+      "test_name": "Conducted Band Edge Emissions",
+      "standard": "§15.407(b)",
+      "procedure": null,
+      "estimated_lab_hours": 4.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "To ensure emissions outside the operating band meet specified limits at the band edges."
+    },
+    {
+      "jurisdiction": "FCC",
+      "radio": "Wi-Fi 5 GHz",
+      "test_name": "Radiated Spurious Emissions (30 MHz – 25 GHz)",
+      "standard": "§15.407(b), §15.209, §15.205",
+      "procedure": null,
+      "estimated_lab_hours": 12.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "To measure unwanted emissions in restricted bands and verify compliance with general radiated field strength limits."
+    },
+    {
+      "jurisdiction": "FCC",
+      "radio": "Wi-Fi 5 GHz",
+      "test_name": "Radiated Peak/Band-Edge/Restricted-Band Emissions",
+      "standard": "§15.407(b), §15.209, §15.205",
+      "procedure": null,
+      "estimated_lab_hours": 8.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "To verify compliance with restricted band and general radiated limits for specific band edge and peak emissions."
+    },
+    {
+      "jurisdiction": "FCC",
+      "radio": "Wi-Fi 5 GHz",
+      "test_name": "DFS Detection and Channel Availability Check",
+      "standard": "§15.407(h)",
+      "procedure": null,
+      "estimated_lab_hours": 16.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "To ensure Dynamic Frequency Selection (DFS) mechanisms operate correctly for radar detection and channel availability."
+    },
+    {
+      "jurisdiction": "FCC",
+      "radio": "Wi-Fi 5 GHz",
+      "test_name": "Transmit Power Control (TPC) Verification",
+      "standard": "§15.407(h)",
+      "procedure": null,
+      "estimated_lab_hours": 4.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "To verify proper operation of Transmit Power Control for reducing interference."
+    },
+    {
+      "jurisdiction": "FCC",
+      "radio": "Bluetooth",
+      "test_name": "Conducted Output Power",
+      "standard": "§15.247",
+      "procedure": null,
+      "estimated_lab_hours": 8.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "To measure the maximum conducted output power of the intentional radiator."
+    },
+    {
+      "jurisdiction": "FCC",
+      "radio": "Bluetooth",
+      "test_name": "Conducted Band Edge Emissions",
+      "standard": "§15.247(d)",
+      "procedure": null,
+      "estimated_lab_hours": 4.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "To ensure emissions outside the operating band meet specified limits at the band edges."
+    },
+    {
+      "jurisdiction": "FCC",
+      "radio": "Bluetooth",
+      "test_name": "Radiated Spurious Emissions (30 MHz – 25 GHz)",
+      "standard": "§15.247(d), §15.209, §15.205",
+      "procedure": null,
+      "estimated_lab_hours": 12.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "To measure unwanted emissions in restricted bands and verify compliance with general radiated field strength limits."
+    },
+    {
+      "jurisdiction": "FCC",
+      "radio": "Bluetooth",
+      "test_name": "Radiated Peak/Band-Edge/Restricted-Band Emissions",
+      "standard": "§15.247(d), §15.209, §15.205",
+      "procedure": null,
+      "estimated_lab_hours": 8.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "To verify compliance with restricted band and general radiated limits for specific band edge and peak emissions."
+    },
+    {
+      "jurisdiction": "FCC",
+      "radio": "NFC",
+      "test_name": "General Radiated Emissions",
+      "standard": "§15.209",
+      "procedure": null,
+      "estimated_lab_hours": 8.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "NFC operates as an intentional radiator at 13.56 MHz, typically regulated under §15.225. However, this specific rule is not covered by the provided Part 15 skill summary. General radiated emission limits under §15.209 apply to all devices. A specialist should confirm the full scope of NFC testing based on §15.225 or other relevant rules."
+    },
+    {
+      "jurisdiction": "FCC",
+      "radio": "UWB",
+      "test_name": "UWB Radiated Emissions (Indoor/Outdoor Operation)",
+      "standard": "§15.519, §15.517",
+      "procedure": null,
+      "estimated_lab_hours": 20.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "To verify compliance with specific UWB emission masks and operational requirements for indoor and outdoor devices."
+    },
+    {
+      "jurisdiction": "FCC",
+      "radio": "UWB",
+      "test_name": "Radiated Spurious Emissions",
+      "standard": "§15.519(c), §15.209, §15.205",
+      "procedure": null,
+      "estimated_lab_hours": 16.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "To measure unwanted emissions in restricted bands and general radiated field strength limits, specific to UWB requirements."
+    },
+    {
+      "jurisdiction": "FCC",
+      "radio": "All Part 15 Radios (Wi-Fi 2.4 GHz, Wi-Fi 5 GHz, Bluetooth, NFC, UWB)",
+      "test_name": "Part 15 Engineering Overhead & Report Drafting",
+      "standard": "FCC Part 15",
+      "procedure": null,
+      "estimated_lab_hours": 75.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "General engineering overhead for test plan development, setup, data review, and report drafting for all Part 15 radios."
+    },
+    {
+      "jurisdiction": "FCC",
+      "radio": "All Transmitting Radios",
+      "test_name": "SAR Engineering Overhead & Report Drafting",
+      "standard": "KDB 447498 D01",
+      "procedure": null,
+      "estimated_lab_hours": 45.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Engineer overhead for SAR campaign planning, test plan creation, data review, and report drafting for all applicable radios."
+    },
+    {
+      "jurisdiction": "FCC",
+      "radio": "All Transmitting Radios",
+      "test_name": "SAR Measurements (Head, Body-worn, Hotspot, Limb)",
+      "standard": "47 CFR §2.1093, KDB 447498 D01",
+      "procedure": "KDB 447498 D01",
+      "estimated_lab_hours": 0.0,
+      "estimated_robot_hours": 150.0,
+      "rationale": "To assess RF exposure compliance for all applicable body positions (Head, Body-worn, Hotspot, Limb) for a multi-radio portable device, considering complex features like WWAN antenna switching and Wi-Fi TAS."
+    },
+    {
+      "jurisdiction": "ISED",
+      "radio": "Wi-Fi 2.4 GHz",
+      "test_name": "Conducted Output Power and EIRP",
+      "standard": "RSS-247",
+      "procedure": null,
+      "estimated_lab_hours": 3.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Required for license-exempt radios operating in the 2400-2483.5 MHz ISM band, per RSS-247 skill summary. Estimated lab hours reflect 30-50% of typical FCC test effort."
+    },
+    {
+      "jurisdiction": "ISED",
+      "radio": "Wi-Fi 2.4 GHz",
+      "test_name": "Conducted Band-Edge Emissions",
+      "standard": "RSS-247",
+      "procedure": null,
+      "estimated_lab_hours": 2.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Required for license-exempt radios per RSS-247 skill summary. Estimated lab hours reflect 30-50% of typical FCC test effort."
+    },
+    {
+      "jurisdiction": "ISED",
+      "radio": "Wi-Fi 2.4 GHz",
+      "test_name": "Radiated Spurious Emissions",
+      "standard": "RSS-247",
+      "procedure": null,
+      "estimated_lab_hours": 4.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Required for license-exempt radios per RSS-247 skill summary. Estimated lab hours reflect 30-50% of typical FCC test effort."
+    },
+    {
+      "jurisdiction": "ISED",
+      "radio": "Wi-Fi 2.4 GHz",
+      "test_name": "Restricted-Band Emissions",
+      "standard": "RSS-Gen §8.10",
+      "procedure": null,
+      "estimated_lab_hours": 2.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Required for license-exempt radios per RSS-247 skill summary. Estimated lab hours reflect 30-50% of typical FCC test effort."
+    },
+    {
+      "jurisdiction": "ISED",
+      "radio": "Wi-Fi 2.4 GHz",
+      "test_name": "Antenna Requirements",
+      "standard": "RSS-Gen §6.8",
+      "procedure": null,
+      "estimated_lab_hours": 1.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Required for license-exempt radios per RSS-247 skill summary. Estimated lab hours reflect 30-50% of typical FCC test effort."
+    },
+    {
+      "jurisdiction": "ISED",
+      "radio": "Wi-Fi 2.4 GHz",
+      "test_name": "Frequency Stability",
+      "standard": "RSS-Gen",
+      "procedure": null,
+      "estimated_lab_hours": 2.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Required for license-exempt radios per RSS-247 skill summary. Estimated lab hours reflect 30-50% of typical FCC test effort."
+    },
+    {
+      "jurisdiction": "ISED",
+      "radio": "Wi-Fi 5 GHz",
+      "test_name": "Conducted Output Power and EIRP",
+      "standard": "RSS-247",
+      "procedure": null,
+      "estimated_lab_hours": 3.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Required for license-exempt radios operating in LE-LAN bands, per RSS-247 skill summary. Estimated lab hours reflect 30-50% of typical FCC test effort."
+    },
+    {
+      "jurisdiction": "ISED",
+      "radio": "Wi-Fi 5 GHz",
+      "test_name": "Conducted Band-Edge Emissions",
+      "standard": "RSS-247",
+      "procedure": null,
+      "estimated_lab_hours": 2.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Required for license-exempt radios per RSS-247 skill summary. Estimated lab hours reflect 30-50% of typical FCC test effort."
+    },
+    {
+      "jurisdiction": "ISED",
+      "radio": "Wi-Fi 5 GHz",
+      "test_name": "Radiated Spurious Emissions",
+      "standard": "RSS-247",
+      "procedure": null,
+      "estimated_lab_hours": 4.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Required for license-exempt radios per RSS-247 skill summary. Estimated lab hours reflect 30-50% of typical FCC test effort."
+    },
+    {
+      "jurisdiction": "ISED",
+      "radio": "Wi-Fi 5 GHz",
+      "test_name": "Restricted-Band Emissions",
+      "standard": "RSS-Gen §8.10",
+      "procedure": null,
+      "estimated_lab_hours": 2.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Required for license-exempt radios per RSS-247 skill summary. Estimated lab hours reflect 30-50% of typical FCC test effort."
+    },
+    {
+      "jurisdiction": "ISED",
+      "radio": "Wi-Fi 5 GHz",
+      "test_name": "Antenna Requirements",
+      "standard": "RSS-Gen §6.8",
+      "procedure": null,
+      "estimated_lab_hours": 1.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Required for license-exempt radios per RSS-247 skill summary. Estimated lab hours reflect 30-50% of typical FCC test effort."
+    },
+    {
+      "jurisdiction": "ISED",
+      "radio": "Wi-Fi 5 GHz",
+      "test_name": "Frequency Stability",
+      "standard": "RSS-Gen",
+      "procedure": null,
+      "estimated_lab_hours": 2.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Required for license-exempt radios per RSS-247 skill summary. Estimated lab hours reflect 30-50% of typical FCC test effort."
+    },
+    {
+      "jurisdiction": "ISED",
+      "radio": "Wi-Fi 5 GHz",
+      "test_name": "Dynamic Frequency Selection (DFS)",
+      "standard": "RSS-247 §6.3",
+      "procedure": null,
+      "estimated_lab_hours": 15.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Required specifically for 5 GHz Wi-Fi per RSS-247 skill summary. Estimated lab hours reflect 30-50% of typical FCC DFS test effort."
+    },
+    {
+      "jurisdiction": "ISED",
+      "radio": "Bluetooth",
+      "test_name": "Conducted Output Power and EIRP",
+      "standard": "RSS-247",
+      "procedure": null,
+      "estimated_lab_hours": 3.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Required for license-exempt radios operating in the 2400-2483.5 MHz ISM band, per RSS-247 skill summary. Estimated lab hours reflect 30-50% of typical FCC test effort."
+    },
+    {
+      "jurisdiction": "ISED",
+      "radio": "Bluetooth",
+      "test_name": "Conducted Band-Edge Emissions",
+      "standard": "RSS-247",
+      "procedure": null,
+      "estimated_lab_hours": 2.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Required for license-exempt radios per RSS-247 skill summary. Estimated lab hours reflect 30-50% of typical FCC test effort."
+    },
+    {
+      "jurisdiction": "ISED",
+      "radio": "Bluetooth",
+      "test_name": "Radiated Spurious Emissions",
+      "standard": "RSS-247",
+      "procedure": null,
+      "estimated_lab_hours": 4.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Required for license-exempt radios per RSS-247 skill summary. Estimated lab hours reflect 30-50% of typical FCC test effort."
+    },
+    {
+      "jurisdiction": "ISED",
+      "radio": "Bluetooth",
+      "test_name": "Restricted-Band Emissions",
+      "standard": "RSS-Gen §8.10",
+      "procedure": null,
+      "estimated_lab_hours": 2.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Required for license-exempt radios per RSS-247 skill summary. Estimated lab hours reflect 30-50% of typical FCC test effort."
+    },
+    {
+      "jurisdiction": "ISED",
+      "radio": "Bluetooth",
+      "test_name": "Antenna Requirements",
+      "standard": "RSS-Gen §6.8",
+      "procedure": null,
+      "estimated_lab_hours": 1.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Required for license-exempt radios per RSS-247 skill summary. Estimated lab hours reflect 30-50% of typical FCC test effort."
+    },
+    {
+      "jurisdiction": "ISED",
+      "radio": "Bluetooth",
+      "test_name": "Frequency Stability",
+      "standard": "RSS-Gen",
+      "procedure": null,
+      "estimated_lab_hours": 2.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Required for license-exempt radios per RSS-247 skill summary. Estimated lab hours reflect 30-50% of typical FCC test effort."
+    },
+    {
+      "jurisdiction": "ISED",
+      "radio": "All Transmitting Radios",
+      "test_name": "Specific Absorption Rate (SAR) Evaluation",
+      "standard": "RSS-102",
+      "procedure": "IEC 62209-2 and IEEE/IEC 62209-1528 (harmonized)",
+      "estimated_lab_hours": 25.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Required for portable and body-worn devices intended for use within 20 cm of the body, per RSS-102 skill summary. Estimated lab hours reflect ~25% of FCC SAR engineering hours for ISED report writeup, with no additional robot hours required."
+    }
+  ]
+}

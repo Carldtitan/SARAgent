@@ -1,0 +1,20 @@
+From: REDACTED
+To: REDACTED
+Subject: Cert kickoff — new flagship smartphone
+
+Team,
+
+We have a new flagship smartphone ready for FCC and ISED certification. The
+hardware spec / FCC test report is attached for your reference.
+
+Target ship-to:
+- United States (FCC)
+- Canada (ISED)
+
+Please scope the certification work and send a quote this week. We'd like to
+start the test campaign within the next two weeks.
+
+Thanks,
+Jane Smith
+Director, Compliance
+Example Vendor Co.

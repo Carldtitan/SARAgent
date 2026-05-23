@@ -1,0 +1,336 @@
+{
+  "project_id": "PRJ-E22C2A67",
+  "device_name": "EchoNote Mini smart speaker",
+  "requirements": [
+    {
+      "jurisdiction": "FCC",
+      "radio": "Wi-Fi 6 (2.4 GHz)",
+      "test_name": "Conducted Output Power",
+      "standard": "FCC Part 15.247(b)",
+      "procedure": "ANSI C63.10",
+      "estimated_lab_hours": 8.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "To measure the maximum conducted output power and ensure compliance with the limits for Digital Transmission Systems operating in the 2400-2483.5 MHz band."
+    },
+    {
+      "jurisdiction": "FCC",
+      "radio": "Wi-Fi 6 (2.4 GHz)",
+      "test_name": "Conducted Band Edge Emissions",
+      "standard": "FCC Part 15.247(d)",
+      "procedure": "ANSI C63.10",
+      "estimated_lab_hours": 6.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "To measure conducted spurious emissions at the band edges of the 2400-2483.5 MHz band, ensuring they meet the specified limits of 20 dB below the peak of the in-band emission."
+    },
+    {
+      "jurisdiction": "FCC",
+      "radio": "Wi-Fi 6 (2.4 GHz)",
+      "test_name": "Radiated Spurious Emissions (30 MHz - 26.5 GHz)",
+      "standard": "FCC Part 15.247(d), 15.209, 15.205",
+      "procedure": "ANSI C63.10",
+      "estimated_lab_hours": 16.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "To measure radiated spurious emissions from 30 MHz up to the 10th harmonic (26.5 GHz) and ensure compliance with general field strength limits, especially in restricted bands."
+    },
+    {
+      "jurisdiction": "FCC",
+      "radio": "Wi-Fi 6 (2.4 GHz)",
+      "test_name": "Radiated Restricted Band Edge Emissions",
+      "standard": "FCC Part 15.205, 15.209",
+      "procedure": "ANSI C63.10",
+      "estimated_lab_hours": 4.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "To measure radiated emissions in FCC Part 15.205 restricted bands, ensuring they comply with the general limits specified in Part 15.209."
+    },
+    {
+      "jurisdiction": "FCC",
+      "radio": "Wi-Fi 6 (2.4 GHz)",
+      "test_name": "Antenna Requirements Verification",
+      "standard": "FCC Part 15.203, 15.247(b)",
+      "procedure": null,
+      "estimated_lab_hours": 2.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "To verify that the antenna used with the device complies with the permanent attachment or unique coupling requirements and gain limits specified in FCC Part 15."
+    },
+    {
+      "jurisdiction": "FCC",
+      "radio": "Bluetooth 5.2",
+      "test_name": "Conducted Output Power",
+      "standard": "FCC Part 15.247(b)",
+      "procedure": "ANSI C63.10",
+      "estimated_lab_hours": 6.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "To measure the maximum conducted output power and ensure compliance with the limits for Digital Transmission Systems operating in the 2400-2483.5 MHz band."
+    },
+    {
+      "jurisdiction": "FCC",
+      "radio": "Bluetooth 5.2",
+      "test_name": "Conducted Band Edge Emissions",
+      "standard": "FCC Part 15.247(d)",
+      "procedure": "ANSI C63.10",
+      "estimated_lab_hours": 4.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "To measure conducted spurious emissions at the band edges of the 2400-2483.5 MHz band, ensuring they meet the specified limits of 20 dB below the peak of the in-band emission."
+    },
+    {
+      "jurisdiction": "FCC",
+      "radio": "Bluetooth 5.2",
+      "test_name": "Radiated Spurious Emissions (30 MHz - 26.5 GHz)",
+      "standard": "FCC Part 15.247(d), 15.209, 15.205",
+      "procedure": "ANSI C63.10",
+      "estimated_lab_hours": 12.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "To measure radiated spurious emissions from 30 MHz up to the 10th harmonic (26.5 GHz) and ensure compliance with general field strength limits, especially in restricted bands."
+    },
+    {
+      "jurisdiction": "FCC",
+      "radio": "Bluetooth 5.2",
+      "test_name": "Radiated Restricted Band Edge Emissions",
+      "standard": "FCC Part 15.205, 15.209",
+      "procedure": "ANSI C63.10",
+      "estimated_lab_hours": 3.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "To measure radiated emissions in FCC Part 15.205 restricted bands, ensuring they comply with the general limits specified in Part 15.209."
+    },
+    {
+      "jurisdiction": "FCC",
+      "radio": "Bluetooth 5.2",
+      "test_name": "Antenna Requirements Verification",
+      "standard": "FCC Part 15.203, 15.247(b)",
+      "procedure": null,
+      "estimated_lab_hours": 2.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "To verify that the antenna used with the device complies with the permanent attachment or unique coupling requirements and gain limits specified in FCC Part 15."
+    },
+    {
+      "jurisdiction": "FCC",
+      "radio": "Wi-Fi 6 (5 GHz)",
+      "test_name": "Conducted Output Power",
+      "standard": "FCC Part 15.407(a)",
+      "procedure": "ANSI C63.10",
+      "estimated_lab_hours": 12.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "To measure the maximum conducted output power and ensure compliance with the limits for unlicensed national information infrastructure (U-NII) devices operating in the 5 GHz band."
+    },
+    {
+      "jurisdiction": "FCC",
+      "radio": "Wi-Fi 6 (5 GHz)",
+      "test_name": "Conducted Band Edge Emissions",
+      "standard": "FCC Part 15.407(b)",
+      "procedure": "ANSI C63.10",
+      "estimated_lab_hours": 8.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "To measure conducted spurious emissions at the band edges of the U-NII 5 GHz bands, ensuring they meet the specified limits."
+    },
+    {
+      "jurisdiction": "FCC",
+      "radio": "Wi-Fi 6 (5 GHz)",
+      "test_name": "Radiated Spurious Emissions (30 MHz - 40 GHz)",
+      "standard": "FCC Part 15.407(b), 15.209, 15.205",
+      "procedure": "ANSI C63.10",
+      "estimated_lab_hours": 20.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "To measure radiated spurious emissions from 30 MHz up to 40 GHz and ensure compliance with general field strength limits, especially in restricted bands, for U-NII devices."
+    },
+    {
+      "jurisdiction": "FCC",
+      "radio": "Wi-Fi 6 (5 GHz)",
+      "test_name": "Radiated Restricted Band Edge Emissions",
+      "standard": "FCC Part 15.205, 15.209",
+      "procedure": "ANSI C63.10",
+      "estimated_lab_hours": 6.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "To measure radiated emissions in FCC Part 15.205 restricted bands, ensuring they comply with the general limits specified in Part 15.209 for U-NII devices."
+    },
+    {
+      "jurisdiction": "FCC",
+      "radio": "Wi-Fi 6 (5 GHz)",
+      "test_name": "DFS Detection and Channel Availability Check",
+      "standard": "FCC Part 15.407(h)",
+      "procedure": "KDB 905462 D02",
+      "estimated_lab_hours": 24.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Required for U-NII devices operating in the 5250-5350 MHz and 5470-5725 MHz DFS bands to detect radar signals and avoid interference."
+    },
+    {
+      "jurisdiction": "FCC",
+      "radio": "Wi-Fi 6 (5 GHz)",
+      "test_name": "Transmit Power Control (TPC) Verification",
+      "standard": "FCC Part 15.407(h)",
+      "procedure": "KDB 905462 D02",
+      "estimated_lab_hours": 8.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Required for U-NII devices employing TPC to verify that the device can reduce its transmit power by at least 3 dB below the maximum output power upon detecting a radar signal."
+    },
+    {
+      "jurisdiction": "FCC",
+      "radio": "Wi-Fi 6 (5 GHz)",
+      "test_name": "Antenna Requirements Verification",
+      "standard": "FCC Part 15.203, 15.407(a)",
+      "procedure": null,
+      "estimated_lab_hours": 2.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "To verify that the antenna used with the U-NII device complies with the permanent attachment or unique coupling requirements and gain limits specified in FCC Part 15."
+    },
+    {
+      "jurisdiction": "FCC",
+      "radio": "System",
+      "test_name": "RF Exposure Evaluation (MPE)",
+      "standard": "FCC Part 1.1310, 2.1091",
+      "procedure": "KDB 447498 D01 (MPE Guidance)",
+      "estimated_lab_hours": 4.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "To evaluate compliance with the maximum permissible exposure (MPE) limits for humans, as the device is not portable and is evaluated per far-field conditions."
+    },
+    {
+      "jurisdiction": "ISED",
+      "radio": "Wi-Fi 6 (2.4 GHz)",
+      "test_name": "Conducted Output Power and EIRP",
+      "standard": "RSS-247, RSS-Gen",
+      "procedure": null,
+      "estimated_lab_hours": 3.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Required for license-exempt transmitters operating in the 2400-2483.5 MHz band."
+    },
+    {
+      "jurisdiction": "ISED",
+      "radio": "Wi-Fi 6 (2.4 GHz)",
+      "test_name": "Conducted Band-Edge Emissions",
+      "standard": "RSS-247",
+      "procedure": null,
+      "estimated_lab_hours": 2.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Required for license-exempt transmitters operating in the 2400-2483.5 MHz band to ensure emissions outside the band comply with limits."
+    },
+    {
+      "jurisdiction": "ISED",
+      "radio": "Wi-Fi 6 (2.4 GHz)",
+      "test_name": "Radiated Spurious Emissions",
+      "standard": "RSS-247, RSS-Gen §8.9, RSS-Gen §8.10",
+      "procedure": null,
+      "estimated_lab_hours": 10.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Required for all intentional radiators to ensure compliance with general field strength limits and restricted band requirements."
+    },
+    {
+      "jurisdiction": "ISED",
+      "radio": "Wi-Fi 6 (2.4 GHz)",
+      "test_name": "Frequency Stability",
+      "standard": "RSS-Gen",
+      "procedure": null,
+      "estimated_lab_hours": 2.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Required to ensure the fundamental emission stays within the designated frequency band."
+    },
+    {
+      "jurisdiction": "ISED",
+      "radio": "Wi-Fi 6 (5 GHz)",
+      "test_name": "Conducted Output Power and EIRP",
+      "standard": "RSS-247, RSS-Gen",
+      "procedure": null,
+      "estimated_lab_hours": 3.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Required for license-exempt transmitters operating in the 5 GHz bands."
+    },
+    {
+      "jurisdiction": "ISED",
+      "radio": "Wi-Fi 6 (5 GHz)",
+      "test_name": "Conducted Band-Edge Emissions",
+      "standard": "RSS-247",
+      "procedure": null,
+      "estimated_lab_hours": 2.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Required for license-exempt transmitters operating in the 5 GHz bands to ensure emissions outside the band comply with limits."
+    },
+    {
+      "jurisdiction": "ISED",
+      "radio": "Wi-Fi 6 (5 GHz)",
+      "test_name": "Radiated Spurious Emissions",
+      "standard": "RSS-247, RSS-Gen §8.9, RSS-Gen §8.10",
+      "procedure": null,
+      "estimated_lab_hours": 10.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Required for all intentional radiators to ensure compliance with general field strength limits and restricted band requirements."
+    },
+    {
+      "jurisdiction": "ISED",
+      "radio": "Wi-Fi 6 (5 GHz)",
+      "test_name": "Frequency Stability",
+      "standard": "RSS-Gen",
+      "procedure": null,
+      "estimated_lab_hours": 2.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Required to ensure the fundamental emission stays within the designated frequency band."
+    },
+    {
+      "jurisdiction": "ISED",
+      "radio": "Wi-Fi 6 (5 GHz)",
+      "test_name": "Dynamic Frequency Selection (DFS)",
+      "standard": "RSS-247 §6.3",
+      "procedure": null,
+      "estimated_lab_hours": 30.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Required for devices operating in the 5250-5350 MHz and 5470-5725 MHz bands to avoid interference with radar systems."
+    },
+    {
+      "jurisdiction": "ISED",
+      "radio": "Bluetooth 5.2",
+      "test_name": "Conducted Output Power and EIRP",
+      "standard": "RSS-247, RSS-Gen",
+      "procedure": null,
+      "estimated_lab_hours": 3.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Required for license-exempt transmitters operating in the 2400-2483.5 MHz band."
+    },
+    {
+      "jurisdiction": "ISED",
+      "radio": "Bluetooth 5.2",
+      "test_name": "Conducted Band-Edge Emissions",
+      "standard": "RSS-247",
+      "procedure": null,
+      "estimated_lab_hours": 2.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Required for license-exempt transmitters operating in the 2400-2483.5 MHz band to ensure emissions outside the band comply with limits."
+    },
+    {
+      "jurisdiction": "ISED",
+      "radio": "Bluetooth 5.2",
+      "test_name": "Radiated Spurious Emissions",
+      "standard": "RSS-247, RSS-Gen §8.9, RSS-Gen §8.10",
+      "procedure": null,
+      "estimated_lab_hours": 10.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Required for all intentional radiators to ensure compliance with general field strength limits and restricted band requirements."
+    },
+    {
+      "jurisdiction": "ISED",
+      "radio": "Bluetooth 5.2",
+      "test_name": "Frequency Stability",
+      "standard": "RSS-Gen",
+      "procedure": null,
+      "estimated_lab_hours": 2.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Required to ensure the fundamental emission stays within the designated frequency band."
+    },
+    {
+      "jurisdiction": "ISED",
+      "radio": "All Radios",
+      "test_name": "Antenna Requirements",
+      "standard": "RSS-Gen §6.8",
+      "procedure": null,
+      "estimated_lab_hours": 1.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Required to ensure the antenna is permanently attached or uses a unique connector, and to document antenna type and gain."
+    },
+    {
+      "jurisdiction": "ISED",
+      "radio": "All Radios",
+      "test_name": "RF Exposure Evaluation (MPE)",
+      "standard": "RSS-102",
+      "procedure": null,
+      "estimated_lab_hours": 2.0,
+      "estimated_robot_hours": 0.0,
+      "rationale": "Required for all radio devices to ensure compliance with RF exposure limits, specifically MPE for non-portable devices based on the device's classification."
+    }
+  ]
+}

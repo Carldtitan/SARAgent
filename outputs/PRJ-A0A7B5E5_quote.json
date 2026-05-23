@@ -1,0 +1,87 @@
+{
+  "project_id": "PRJ-A0A7B5E5",
+  "lines": [
+    {
+      "description": "[FCC] Bluetooth Low Energy 5.3 — Conducted Output Power",
+      "hours": 5.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 1500.0
+    },
+    {
+      "description": "[FCC] Bluetooth Low Energy 5.3 — Conducted Band-Edge Emissions",
+      "hours": 5.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 1500.0
+    },
+    {
+      "description": "[FCC] Bluetooth Low Energy 5.3 — Radiated Spurious Emissions",
+      "hours": 10.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 3000.0
+    },
+    {
+      "description": "[FCC] Bluetooth Low Energy 5.3 — Radiated Restricted Band Emissions",
+      "hours": 8.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 2400.0
+    },
+    {
+      "description": "[FCC] Bluetooth Low Energy 5.3 — Antenna Requirements Check",
+      "hours": 2.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 600.0
+    },
+    {
+      "description": "[FCC] Bluetooth Low Energy 5.3 — Specific Absorption Rate (SAR) Evaluation",
+      "hours": 55.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 16000.0
+    },
+    {
+      "description": "[ISED] Bluetooth Low Energy 5.3 — Conducted Output Power and EIRP",
+      "hours": 2.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 600.0
+    },
+    {
+      "description": "[ISED] Bluetooth Low Energy 5.3 — Conducted Band-edge Emissions",
+      "hours": 2.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 600.0
+    },
+    {
+      "description": "[ISED] Bluetooth Low Energy 5.3 — Radiated Spurious Emissions",
+      "hours": 6.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 1800.0
+    },
+    {
+      "description": "[ISED] Bluetooth Low Energy 5.3 — Restricted-band Emissions",
+      "hours": 3.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 900.0
+    },
+    {
+      "description": "[ISED] Bluetooth Low Energy 5.3 — Antenna Requirements",
+      "hours": 1.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 300.0
+    },
+    {
+      "description": "[ISED] Bluetooth Low Energy 5.3 — Frequency Stability",
+      "hours": 2.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 600.0
+    },
+    {
+      "description": "[ISED] Bluetooth Low Energy 5.3 — SAR Evaluation",
+      "hours": 5.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 1500.0
+    }
+  ],
+  "subtotal_usd": 31300.0,
+  "admin_fee_usd": 1500.0,
+  "total_usd": 32800.0,
+  "estimated_calendar_weeks": 6
+}

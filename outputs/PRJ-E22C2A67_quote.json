@@ -1,0 +1,207 @@
+{
+  "project_id": "PRJ-E22C2A67",
+  "lines": [
+    {
+      "description": "[FCC] Wi-Fi 6 (2.4 GHz) — Conducted Output Power",
+      "hours": 8.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 2400.0
+    },
+    {
+      "description": "[FCC] Wi-Fi 6 (2.4 GHz) — Conducted Band Edge Emissions",
+      "hours": 6.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 1800.0
+    },
+    {
+      "description": "[FCC] Wi-Fi 6 (2.4 GHz) — Radiated Spurious Emissions (30 MHz - 26.5 GHz)",
+      "hours": 16.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 4800.0
+    },
+    {
+      "description": "[FCC] Wi-Fi 6 (2.4 GHz) — Radiated Restricted Band Edge Emissions",
+      "hours": 4.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 1200.0
+    },
+    {
+      "description": "[FCC] Wi-Fi 6 (2.4 GHz) — Antenna Requirements Verification",
+      "hours": 2.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 600.0
+    },
+    {
+      "description": "[FCC] Bluetooth 5.2 — Conducted Output Power",
+      "hours": 6.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 1800.0
+    },
+    {
+      "description": "[FCC] Bluetooth 5.2 — Conducted Band Edge Emissions",
+      "hours": 4.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 1200.0
+    },
+    {
+      "description": "[FCC] Bluetooth 5.2 — Radiated Spurious Emissions (30 MHz - 26.5 GHz)",
+      "hours": 12.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 3600.0
+    },
+    {
+      "description": "[FCC] Bluetooth 5.2 — Radiated Restricted Band Edge Emissions",
+      "hours": 3.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 900.0
+    },
+    {
+      "description": "[FCC] Bluetooth 5.2 — Antenna Requirements Verification",
+      "hours": 2.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 600.0
+    },
+    {
+      "description": "[FCC] Wi-Fi 6 (5 GHz) — Conducted Output Power",
+      "hours": 12.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 3600.0
+    },
+    {
+      "description": "[FCC] Wi-Fi 6 (5 GHz) — Conducted Band Edge Emissions",
+      "hours": 8.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 2400.0
+    },
+    {
+      "description": "[FCC] Wi-Fi 6 (5 GHz) — Radiated Spurious Emissions (30 MHz - 40 GHz)",
+      "hours": 20.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 6000.0
+    },
+    {
+      "description": "[FCC] Wi-Fi 6 (5 GHz) — Radiated Restricted Band Edge Emissions",
+      "hours": 6.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 1800.0
+    },
+    {
+      "description": "[FCC] Wi-Fi 6 (5 GHz) — DFS Detection and Channel Availability Check",
+      "hours": 24.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 7200.0
+    },
+    {
+      "description": "[FCC] Wi-Fi 6 (5 GHz) — Transmit Power Control (TPC) Verification",
+      "hours": 8.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 2400.0
+    },
+    {
+      "description": "[FCC] Wi-Fi 6 (5 GHz) — Antenna Requirements Verification",
+      "hours": 2.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 600.0
+    },
+    {
+      "description": "[FCC] System — RF Exposure Evaluation (MPE)",
+      "hours": 4.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 1200.0
+    },
+    {
+      "description": "[ISED] Wi-Fi 6 (2.4 GHz) — Conducted Output Power and EIRP",
+      "hours": 3.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 900.0
+    },
+    {
+      "description": "[ISED] Wi-Fi 6 (2.4 GHz) — Conducted Band-Edge Emissions",
+      "hours": 2.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 600.0
+    },
+    {
+      "description": "[ISED] Wi-Fi 6 (2.4 GHz) — Radiated Spurious Emissions",
+      "hours": 10.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 3000.0
+    },
+    {
+      "description": "[ISED] Wi-Fi 6 (2.4 GHz) — Frequency Stability",
+      "hours": 2.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 600.0
+    },
+    {
+      "description": "[ISED] Wi-Fi 6 (5 GHz) — Conducted Output Power and EIRP",
+      "hours": 3.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 900.0
+    },
+    {
+      "description": "[ISED] Wi-Fi 6 (5 GHz) — Conducted Band-Edge Emissions",
+      "hours": 2.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 600.0
+    },
+    {
+      "description": "[ISED] Wi-Fi 6 (5 GHz) — Radiated Spurious Emissions",
+      "hours": 10.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 3000.0
+    },
+    {
+      "description": "[ISED] Wi-Fi 6 (5 GHz) — Frequency Stability",
+      "hours": 2.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 600.0
+    },
+    {
+      "description": "[ISED] Wi-Fi 6 (5 GHz) — Dynamic Frequency Selection (DFS)",
+      "hours": 30.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 9000.0
+    },
+    {
+      "description": "[ISED] Bluetooth 5.2 — Conducted Output Power and EIRP",
+      "hours": 3.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 900.0
+    },
+    {
+      "description": "[ISED] Bluetooth 5.2 — Conducted Band-Edge Emissions",
+      "hours": 2.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 600.0
+    },
+    {
+      "description": "[ISED] Bluetooth 5.2 — Radiated Spurious Emissions",
+      "hours": 10.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 3000.0
+    },
+    {
+      "description": "[ISED] Bluetooth 5.2 — Frequency Stability",
+      "hours": 2.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 600.0
+    },
+    {
+      "description": "[ISED] All Radios — Antenna Requirements",
+      "hours": 1.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 300.0
+    },
+    {
+      "description": "[ISED] All Radios — RF Exposure Evaluation (MPE)",
+      "hours": 2.0,
+      "rate_usd_per_hour": 300.0,
+      "subtotal_usd": 600.0
+    }
+  ],
+  "subtotal_usd": 69300.0,
+  "admin_fee_usd": 1500.0,
+  "total_usd": 70800.0,
+  "estimated_calendar_weeks": 6
+}

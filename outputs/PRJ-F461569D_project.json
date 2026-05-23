@@ -1,0 +1,14 @@
+{
+  "project_id": "PRJ-F461569D",
+  "device_name": "FitTrack Mini",
+  "device_codename": "FT-M1",
+  "applicant": "FitTrack Wearables",
+  "contact_name": "Priya Shah",
+  "contact_email": "REDACTED",
+  "target_jurisdictions": [
+    "FCC",
+    "ISED"
+  ],
+  "spec_filename": "bom_fittrack_mini.md",
+  "raw_email": "From: REDACTED\nTo: REDACTED\nSubject: Cert kickoff — FitTrack Mini fitness band (FT-M1)\n\nHi LabPilot,\n\nWe're getting ready to launch our new wrist-worn fitness tracker, FitTrack Mini\n(model FT-M1). The product spec is attached.\n\nTarget ship-to:\n- United States (FCC)\n- Canada (ISED)\n\nWe've finished design freeze and we have working DVT units. We'd like to start\nthe cert campaign by mid-June.\n\nPlease scope and quote.\n\nThanks,\nPriya Shah\nHardware Compliance, FitTrack Wearables\n"
+}

@@ -1,0 +1,18 @@
+From: REDACTED
+To: REDACTED
+Subject: Cert kickoff — PulsePro Watch (PP-CW-3) — full LTE smartwatch
+
+Hi LabPilot,
+
+Our flagship smartwatch is approaching the FCC/ISED certification window.
+PulsePro Watch (PP-CW-3) — full standalone LTE-M, Wi-Fi 6, BLE, UWB, NFC.
+Body-worn, 24/7 wear. Spec attached.
+
+Target ship-to: USA and Canada.
+
+Need a quote and target start date this week. We want the test campaign locked
+in for July.
+
+Thanks,
+Rena Kim
+Director, Wireless Compliance, PulsePro Tech

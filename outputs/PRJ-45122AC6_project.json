@@ -1,0 +1,14 @@
+{
+  "project_id": "PRJ-45122AC6",
+  "device_name": "PulsePro Watch",
+  "device_codename": "PP-CW-3",
+  "applicant": "PulsePro Tech",
+  "contact_name": "Rena Kim",
+  "contact_email": "REDACTED",
+  "target_jurisdictions": [
+    "FCC",
+    "ISED"
+  ],
+  "spec_filename": "bom_pulsepro_watch.md",
+  "raw_email": "From: REDACTED\nTo: REDACTED\nSubject: Cert kickoff — PulsePro Watch (PP-CW-3) — full LTE smartwatch\n\nHi LabPilot,\n\nOur flagship smartwatch is approaching the FCC/ISED certification window.\nPulsePro Watch (PP-CW-3) — full standalone LTE-M, Wi-Fi 6, BLE, UWB, NFC.\nBody-worn, 24/7 wear. Spec attached.\n\nTarget ship-to: USA and Canada.\n\nNeed a quote and target start date this week. We want the test campaign locked\nin for July.\n\nThanks,\nRena Kim\nDirector, Wireless Compliance, PulsePro Tech\n"
+}

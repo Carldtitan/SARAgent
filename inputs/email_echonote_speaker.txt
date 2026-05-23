@@ -1,0 +1,18 @@
+From: REDACTED
+To: REDACTED
+Subject: Cert kickoff — EchoNote Mini smart speaker (EN-MS-1)
+
+Hello,
+
+EchoNote Mini is our new tabletop smart speaker. Wi-Fi 6 (2.4 + 5 GHz) plus
+Bluetooth for setup. Spec attached.
+
+Target ship-to: USA and Canada.
+
+This device is wall-powered and sits on a counter — not portable, not body-worn.
+We expect MPE rather than SAR.
+
+Please scope and send a quote.
+
+Tom Lee
+Compliance, EchoNote Audio
